@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CatChat</string>
+    <string name="inbox">Inbox</string>
+    <string name="help">Help</string>
+    <string name="sent_items">Sent items</string>
+    <string name="support">Support</string>
+    <string name="support_category">Support</string>
+</resources>
